@@ -3,6 +3,7 @@ In an effort to keep this campaign's worldbuilding easily accessible, I'm going 
 
 ## Everyday Differences
 [[Daylight and Timekeeping]]
+
 [[Stillmist]]
 ## Countries
 
