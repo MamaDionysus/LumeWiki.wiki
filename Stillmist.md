@@ -1,0 +1,2 @@
+## The Edge of the World
+As one travels further from the center of Lume's habitable zone, things become both colder and darker. The very limit of human habitability is marked by a phenomenon called the Stillmist, where water droplets freeze in the air as a dense, biting fog. While it's possible to travel in the Stillmist, few choose to do so, as the hardship of surviving in it has halted attempts to discover any meaningful resources to be gained from within its depths.
