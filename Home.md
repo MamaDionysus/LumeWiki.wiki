@@ -2,7 +2,8 @@
 In an effort to keep this campaign's worldbuilding easily accessible, I'm going to try and structure it as a wiki and host it here on Github so answers and context can be easily accessible if I'm otherwise busy.
 
 ## Everyday Differences
-
+[[Daylight and Timekeeping]]
+[[Stillmist]]
 ## Countries
 
 ## Religion
