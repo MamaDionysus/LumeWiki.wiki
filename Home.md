@@ -15,3 +15,4 @@ In an effort to keep this campaign's worldbuilding easily accessible, I'm going 
 [[Spirit Dancers]]
 
 ## Factions and Cultures
+[[The Guild of Intercessors]]
