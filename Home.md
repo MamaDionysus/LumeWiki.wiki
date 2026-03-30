@@ -6,9 +6,12 @@ In an effort to keep this campaign's worldbuilding easily accessible, I'm going 
 
 [[Stillmist]]
 
+[[The Song]]
+
 ## Countries
 [[The Southern Empire]]
 
 ## Religion
+[[Spirit Dancers]]
 
 ## Factions and Cultures
