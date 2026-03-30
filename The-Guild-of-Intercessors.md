@@ -1,0 +1,6 @@
+## A World Connected
+In the early days after the Dawn, people's means of communication were disconnected, and as city-states grew, it became necessary to send messengers from place to place. However, in times of strife, it was often difficult to tender a surrender due to distrust of those messengers. Out of this hardship and distrust was born the Guild of Intercessors, an independent network of psychics who act as messengers who need no travel, and whose independence from the powers they serve makes trust an easy thing.
+
+The Intercessors are in a constant state of psychic rapport (see Blue Rose rules, page 106), making the Guild something of a hivemind. There's usually an Intercessor in every king's court, plus a few spread throughout major towns so that laypeople and merchants can make use of their services for their own matters. While it's not customary to pay Intercessors, their roles are considered important enough that they can call upon basically anyone with shelter and food to help provide for them when necessary.
+
+It takes many years to train even one new Intercessor, since even after they have developed their psychic contact arcanum well, they must become personally familiar with every other Intercessor to maintain that contact over any distance.
