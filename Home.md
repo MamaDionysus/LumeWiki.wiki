@@ -13,6 +13,7 @@ In an effort to keep this campaign's worldbuilding easily accessible, I'm going 
 
 ## Religion
 [[The Celestial Court]]
+
 [[Spirit Dancers]]
 
 ## Factions and Cultures
