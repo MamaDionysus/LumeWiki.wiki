@@ -4,7 +4,7 @@ Ría Clóideach is a city-state on the southern edge of the eastern continent, s
 According to local myth, the progenitor of the Clóideachí people, a sea-folk woman named Pekama, cried out to the Woodsman, god of the home, for a home for the sea-folk, apart from the Night People who seemed to rule every city-state. The Woodsman, hearing her cry, cut a steep bay into the coastline, too steep for those who cling to dryness to ever settle. However, not wanting the sea-folk to grow strange apart from other thinking people, he saw fit that they should share their homeland with a fey court, drawing the waters up to the doorway of Keep Cerulea, where the Sídhe Gorma (Blue Fey) keep court.
 
 # Geography
-Ría Clóideach is, as the name suggests, settled in a [https://en.wikipedia.org/wiki/Ria](ría)
+Ría Clóideach is, as the name suggests, settled in a [https://en.wikipedia.org/wiki/Ria|ría]
 
 # Politics
 
