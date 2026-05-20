@@ -2,6 +2,8 @@ The Southern Empire is a country on the southernmost habitable continent on Lume
 
 While the Empire lays claim to the whole of the southern continent, the city-state of Achyria holds the Northwest region of the continent and has thus far rejected the empire's overtures.
 
+In addition to its settlements on the Southern Continent, the Empire has also welcomed the city-state of Arrowcrag on the Eastern Continent into its fold.
+
 # History
 In the year 443, Frostgairdín's king, Pammon II, called fellow rulers Mneme of Ardespont and Kylon of Stonehill to council in the village of Oakenward, a long-contested territory to which all three cities laid claim. Sources differ on the starting place of the negotiations (a common rumor holds that Pammon initially offered a complex system of rotating taxes on the village), but the outcome after three years of bargaining was the establishment of the Southern Empire in its earliest form, with Mneme's daughter, Clio, as the first empress.
 
